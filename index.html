@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>奇思妙想 · 学习网站首页</title>
+  <meta name="description" content="奇思妙想的网络安全技术应用学生学习网站，郑州信息科技职业学院信息安全与人工智能。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html"><span class="logo-mark"></span>奇思妙想的学习网站</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">首页</a></li>
+          <li><a href="about.html">关于</a></li>
+          <li><a href="courses.html">课程</a></li>
+          <li><a href="stats.html">成果</a></li>
+          <li><a href="contact.html">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main>
+
+  <!-- 一、首屏 -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="hero-tag">郑州信息科技职业学院 · 信息安全与人工智能</p>
+        <h1 class="hero-name">奇思妙想</h1>
+        <p class="hero-sub">网络安全技术应用学生小组，学习网络安全技术一年多，喜欢从原理出发，把每一个漏洞的成因弄清楚，再动手复现、记录、复盘。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="about.html">了解我们</a>
+          <a class="btn btn-ghost" href="contact.html">联系我们</a>
+        </div>
+      </div>
+
+      <div class="hero-img reveal">
+        <img src="hero.jpg" alt="美丽的海滨黄昏风景">
+      </div>
+    </div>
+  </section>
+
+  <!-- 二、关于我们 -->
+  <section class="section reveal" id="about">
+    <div class="section-head">
+      <span class="section-num">一</span>
+      <h2>关于我们</h2>
+    </div>
+
+    <div class="about-card">
+      <p>我们是郑州信息科技职业学院信息安全与人工智能专业的一名在校学生小组，学习网络安全技术已经一年多。比起死记结论，我们更愿意先把一个漏洞的成因弄清楚，再动手复现、记录笔记，最后整理成可以随时复盘的资料。</p>
+      <p>目前主修网络安全技术、网络安全等级保护、网络攻防技术，同时也在学习网页前端设计与制作，希望自己能同时看懂网页的呈现方式，以及它背后可能存在的安全问题。</p>
+      <p>平时喜欢把学到的东西整理成文档，也愿意把踩过的坑写下来，方便后来的人少走一段弯路。</p>
+    </div>
+  </section>
+
+  <!-- 三、主学课程 -->
+  <section class="section reveal" id="courses">
+    <div class="section-head">
+      <span class="section-num">二</span>
+      <h2>主学课程</h2>
+    </div>
+
+    <div class="course-grid">
+      <article class="course-card">
+        <span class="course-index">一</span>
+        <h3>网络安全技术</h3>
+        <p>从密码学基础、网络协议分析，到常见漏洞的成因与防护思路，把零散的知识点串成一条完整的线。</p>
+        <ul class="course-tags">
+          <li>协议分析</li>
+          <li>漏洞原理</li>
+          <li>安全加固</li>
+        </ul>
+      </article>
+
+      <article class="course-card">
+        <span class="course-index">二</span>
+        <h3>网络安全等级保护</h3>
+        <p>梳理定级、备案、建设整改、等级测评与监督检查的完整流程，理解每一项要求背后的实际意义。</p>
+        <ul class="course-tags">
+          <li>等级定级</li>
+          <li>测评要点</li>
+          <li>整改方案</li>
+        </ul>
+      </article>
+
+      <article class="course-card">
+        <span class="course-index">三</span>
+        <h3>网络攻防技术</h3>
+        <p>以攻促防，熟悉信息收集、漏洞利用、权限提升与日志溯源的思路，在合法的实验环境里反复练习。</p>
+        <ul class="course-tags">
+          <li>信息收集</li>
+          <li>漏洞验证</li>
+          <li>日志溯源</li>
+        </ul>
+      </article>
+
+      <article class="course-card">
+        <span class="course-index">四</span>
+        <h3>网页前端设计与制作</h3>
+        <p>掌握页面结构、样式布局与交互逻辑，从零搭建清晰、可访问、兼顾安全意识的网页作品。</p>
+        <ul class="course-tags">
+          <li>页面结构</li>
+          <li>样式布局</li>
+          <li>交互基础</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 四、数据统计 -->
+  <section class="section stats reveal" id="stats">
+    <div class="section-head">
+      <span class="section-num">三</span>
+      <h2>数据统计</h2>
+    </div>
+
+    <div class="stats-panel">
+      <div class="stat">
+        <span class="stat-num" data-count="2">0</span><span class="stat-unit">年</span>
+        <p class="stat-label">从学时间</p>
+      </div>
+      <div class="stat">
+        <span class="stat-num stat-text">学生</span>
+        <p class="stat-label">当前身份</p>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="3">0</span><span class="stat-unit">篇</span>
+        <p class="stat-label">论文</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五、联系方式 -->
+  <section class="section reveal" id="contact">
+    <div class="section-head">
+      <span class="section-num">四</span>
+      <h2>联系方式</h2>
+    </div>
+
+    <div class="contact-card">
+      <p class="contact-lead">如果想交流学习心得、讨论技术问题，欢迎联系我们。</p>
+      <a class="contact-mail" href="mailto:110@example.com">110</a>
+      <p class="contact-info">郑州信息科技职业学院 · 信息安全与人工智能</p>
+    </div>
+
+    <p class="footer-note">学习网站 · 奇思妙想</p>
+  </section>
+
+</main>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
